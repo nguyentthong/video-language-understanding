@@ -284,6 +284,7 @@ The shift toward general-purpose video-language models has produced a new wave o
 | `VCR-Bench` | [Paper](https://arxiv.org/abs/2504.07956) | Mixed | Video CoT reasoning | Comprehensive video chain-of-thought benchmark |
 | `VR-Bench` | [Paper](https://arxiv.org/abs/2506.10857) | Mixed | Video reasoning | Probes spatiotemporal reasoning with verifier |
 | `MMDuet / MT-Video-Bench` | [Paper](https://arxiv.org/abs/2510.17722) | Mixed | Multi-turn VideoQA | Holistic eval of multi-turn video dialogue |
+| `GameplayQA` | [Paper](https://arxiv.org/abs/2603.24329) · [Data](https://huggingface.co/datasets/wangyz1999/GameplayQA) | 3D games | VideoQA | 2.4K MCQs on gameplay from 9 games, some with synchronized multi-POV clips |
 
 ---
 
